@@ -1,0 +1,8 @@
+# 2024/12/24
+I have planned to make a game on console using c in the thought that I can learn something new and increase my knowledge on it.
+I first started to code the game without publishing any where, the code was working fine then I messed up something I did not knew what I made the mistake so I planned to start over so I could understand in the way of making the game. I decided to upload in git hub because when I delete some code by mistake or in the name of change and it breaks the game and I can retrieve the working version of the game from git hub to continue. So now I may not have to start over because some code got broken in the way.
+
+It has been three days after I had started the project idea and working on it. Before I planed to make hang man I had made some other small programs to learn one of the program was to generate random password. The program asks for a input of the user wanted password length and it generates random symbols, number, letters (capital and small), in the range of the inputted length. The program was finished 90% but I struggled to and a function to combine the generated random integers and give it to the user. So the program only generates random integer.
+
+
+I am posting in repo to not loose the confident and sharing among other and also trying to enjoy some thing. I am planning to record my progress in git hub for me to look at it in the future.
